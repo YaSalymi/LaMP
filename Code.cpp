@@ -45,4 +45,5 @@ public:
 
         return *max_element(sum_student_count.begin(), sum_student_count.end());
     }
+
 };
